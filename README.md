@@ -24,7 +24,7 @@ An XMPP chatbot that forwards messages to an Ollama server and returns the model
 Clone the repository and create a virtual environment:
 
 ```bash
-git clone https://github.com/rkarpuzov/ollama-xmpp-bot.git 
+git clone https://github.com/cointechnet/ollama-xmpp-bot.git 
 cd ollama-xmpp-bot
 
 python3 -m venv .venv
